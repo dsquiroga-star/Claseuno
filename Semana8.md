@@ -1,42 +1,27 @@
-# Introduccion GitHub desktop
+# Yo en 10 años
 
-> **"El código limpio siempre parece que fue escrito por alguien a quien le importa."** — *Robert C. Martin*
+## Mi empresa en 2036
 
-Este documento sirve como guía principal, documentación técnica y bitácora de desarrollo. Está diseñado para aprovechar al máximo el motor de renderizado de **Visual Studio Code**.
+De aqui a 10 años me veo liderando mi propia empresa consolidada en el sector tecnologico, especializada en servicio tecnico avanzado y venta de equipos de computo de alto rendimiento. Un lugar donde la innovacion y la confianza sean el estandarte principal, dominando el mercado y resolviendo los problemas mas complejos de hardware y software.
 
-![alvaro](img/Captura%20de%20pantalla%202026-12-03%20114237.png)
+## Mis aspiraciones
 
----
+- **Ser exitoso:** Alcanzar la libertad financiera y el reconocimiento profesional por el impacto real de mi trabajo.
+- **Ser un buen jefe:** Liderar con el ejemplo, formar un equipo solido, valorar el talento de mi gente y crear un ambiente donde todos crezcan conmigo.
+- **Ser un mejor hermano:** Estar siempre presente, ser un apoyo incondicional y un referente positivo para mi familia en cada paso.
+- **Estar en buena forma fisica:** Mantener disciplina con el entrenamiento y la salud, teniendo la energia y fortaleza necesarias para rendir al maximo en cada area de mi vida.
+- **Estar presente para mis amigos:** Conservar las amistades reales sin importar que tan ocupado este, haciendo tiempo para compartir buenos momentos y apoyar a los mios cuando lo necesiten.
 
-##  Índice de Contenidos
+## Vision y metas materiales
 
-1. [hola1](#-hola1)
-2. [hola2](#-hola2)
-3. [hola3](#-hola3)
-4. [hola4](#-hola4)
-5. [hola5](#-hola5)
-6. [hola6](#-hola6)
+### El vehiculo de mis sueños
 
----
+![Mi camionetota](img/camioneta.jpeg)
 
-##  Lista puntito
+### Mi hogar
 
-* **Rendimiento:** Tiempos de respuesta inferiores a `150ms` en consultas críticas.
-* **Seguridad:** Autenticación robusta mediante *JSON Web Tokens* (JWT) y encriptación de extremo a extremo.
-* **Escalabilidad:** Diseño modular preparado para contenedores y microservicios.
+![Mi casota](img/casa.jpeg)
 
----
+### Lo mas importante
 
-##  Tablash
-
-
-
-| Capa | Tecnología Principal | Versión | Estado |
-| :--- | :--- | :---: | :--- |
-| **Frontend** | React + TypeScript | `19.x` | 🟢 Estable |
-| **Backend** | Node.js / Fastify | `22.x` | 🟡 En desarrollo |
-| **Base de Datos** | PostgreSQL | `16.4` | 🟢 Estable |
-| **Caché** | Redis | `7.2` | 🔴 Pendiente |
-| **Despliegue** | Docker + GitHub Actions | `Latest` | 🟡 En pruebas |
-
----
+![Mi familia](img/familia.jpeg)
